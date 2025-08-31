@@ -1,0 +1,54 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=200px, initial-scale=1.0">
+    <title>Gallaxy</title>
+    <script src="./script.js"></script>
+    
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300&display=swap" rel="stylesheet">
+
+</head>
+  <body>
+    <header>
+      The Solar System:hover over the planets to explore
+    </header>
+    <div class='planets'>
+      <div class='planet' id='Mercury' onmouseover='showdetails(0)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Venus' onmouseover='showdetails(1)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Earth' onmouseover='showdetails(2)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Mars' onmouseover='showdetails(3)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Jupiter' onmouseover='showdetails(4)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Saturn' onmouseover='showdetails(5)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Uranus' onmouseover='showdetails(6)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Neptune' onmouseover='showdetails(7)' onmouseleave='hidedetails()'>
+      </div>
+           <div class='planet' id='Pluto' onmouseover='showdetails(8)' onmouseleave='hidedetails()'>
+      </div>
+<div id="Display">
+            <div>Name: <span id="name"></span> </div>
+           
+            <div>Circumference: <span id="circumference"></span></div>
+            <div>Distance: <span id="distance"></span> </div>
+        
+        </div>
+
+        <div id="Display2">
+            <span id="info"></span>
+        </div>
+  
+        
+    </div>
+  </body>
+</html>
